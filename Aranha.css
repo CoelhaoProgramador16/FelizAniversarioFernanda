@@ -1,0 +1,399 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
+
+/* font-family: "Archivo Black", sans-serif; */
+
+@import url('https://fonts.googleapis.com/css2?family=Metal+Mania&display=swap');
+
+/* font-family: "Metal Mania", system-ui; */
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+/*  font-family: "Outfit", sans-serif; */
+
+@import url('https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&display=swap');
+
+/* font-family: "Comic Relief", system-ui; */
+
+@import url('https://fonts.googleapis.com/css2?family=Mogra&display=swap');
+
+/* font-family: "Mogra", system-ui; */
+
+@import url('https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&display=swap');
+
+/* font-family: "Cherry Bomb One", system-ui; */
+
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+/* font-family: "Pacifico", cursive; */
+
+@import url('https://fonts.googleapis.com/css2?family=Akaya+Kanadaka&display=swap');
+
+/* font-family: "Akaya Kanadaka", system-ui; */
+
+@import url('https://fonts.googleapis.com/css2?family=Satisfy&display=swap');
+
+/* font-family: "Satisfy", cursive; */
+
+@import url('https://fonts.googleapis.com/css2?family=Gorditas:wght@400;700&display=swap');
+
+/* font-family: "Gorditas", serif; */
+
+@import url('https://fonts.googleapis.com/css2?family=Chango&display=swap');
+
+/* font-family: "Chango", sans-serif; */
+
+@import url('https://fonts.googleapis.com/css2?family=Potta+One&display=swap');
+
+/* font-family: "Potta One", system-ui; */
+
+@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap');
+
+/* font-family: "Luckiest Guy", cursive; */
+
+*{
+
+    padding: 0%;
+
+    margin: 0%;
+
+}
+
+img{
+
+    max-width: 700px;
+
+    max-height: 600px;
+
+    border-radius: 60px;
+
+    animation: sombra 2s forwards ease-in-out;
+
+    margin-right: 10rem;
+
+    margin-top: 10rem;
+
+}
+
+body{
+
+    background-color: #ffffff;
+
+}
+
+.titulo{
+
+    height: 20rem;
+
+    background-color: #9e0b52;
+
+    display: flex;
+
+    text-align: center
+
+}
+
+.titulo_texto{
+
+    margin: 6rem auto;
+
+    font-size: 6rem;
+
+    color: white;
+
+    font-family: "Archivo Black", sans-serif;
+
+    -webkit-text-stroke: 4px #c62573;
+
+    text-shadow: 0px 5px 3px #FE228E,
+
+                0px 7px 7px #FE228E,
+
+                0px 10px 9px #FE228E;
+
+}
+
+.texto{
+
+    display: flex;
+
+    text-align: left;
+
+    margin-top: 6rem;
+
+    margin-left: 5rem;
+
+    margin-right: 5rem; 
+
+}
+
+.paragrafo{
+
+    padding: 2rem 6rem;
+    
+    margin-right: 13rem;
+
+    margin-left: 2rem;
+
+    margin-bottom: 4rem;
+
+    background-color: #ef549f;
+
+    font-size: 2rem;
+
+    border-radius: 50px;
+
+    color: white;
+
+    text-shadow: 0px 2px 3px rgb(32, 32, 32);
+
+    line-height: 3.6rem;
+
+}
+
+.madame{
+
+    font-size: 4rem;
+
+    font-family: "Metal Mania", system-ui;
+
+    color: #3eb2ff;
+
+    text-shadow: 0px 8px 2px #b71865,
+
+                0px 6px 0px #ae2567;
+
+}
+
+.elas{
+
+    font-family: "Outfit", sans-serif;
+
+    font-size: 2.5rem;
+
+    text-shadow: -3px 4px 0pc rgb(188, 19, 95);
+
+}
+
+.piru{
+
+    font-size: 3rem;
+
+    font-family: "Comic Relief", system-ui;
+
+    font-weight: 800;
+
+    color: #FE9EC7;
+
+    -webkit-text-stroke: 2px #98084d;
+
+    text-shadow: 0px 4px 0px black;
+
+}
+
+.gordinho{
+
+    font-size: 3rem;
+
+    font-family: "Mogra", system-ui;
+
+    color: rgb(229, 18, 18);
+
+    text-shadow: 2px 4px 2px rgb(26, 26, 26);
+
+}
+
+.habilidades{
+
+    font-family: "Cherry Bomb One", system-ui;
+
+    font-weight: 500;
+
+    font-size: 3.5rem;
+
+    -webkit-text-stroke: 2px rgb(227, 14, 145);
+
+    text-shadow: -2px 4px 3px rgb(29, 29, 29);
+
+}
+
+.cantar{
+
+    font-family: "Pacifico", cursive;
+
+    font-size: 3.5rem;
+
+    color: rgb(166, 0, 255);
+
+    text-shadow: 2px 4px 0px #3200DB;
+
+}
+
+.super{
+
+    font-size: 3.5rem;
+
+    font-family: "Akaya Kanadaka", system-ui;
+
+    font-weight: 400;
+
+    color: #15e2ca;
+
+    -webkit-text-stroke: 2px #a900bf;
+
+    text-shadow: -3px 4px 3px black;
+
+}
+
+.com{
+
+    font-size: 2.8rem;
+
+    font-family: "Satisfy", cursive;
+
+    font-weight: 600;
+
+    color: #62eff1;
+
+    text-shadow: -3px 3px 0px rgb(7, 105, 224);
+
+}
+
+.musica{
+
+    font-size: 3rem;
+
+    font-weight: 400;
+
+    font-family: "Gorditas", serif;
+
+    color: #fdf54b;
+
+    text-shadow: -1px 3px 3px rgb(71, 62, 233);
+
+    -webkit-text-stroke: 2px rgb(159, 0, 194);
+
+}
+
+.etc{
+
+    font-family: "Outfit", sans-serif;
+
+    font-size: 2.5rem;
+
+    text-shadow: 3px 3.5px 2px rgb(129, 0, 73);
+
+}
+
+.montao{
+
+    font-family: "Chango", sans-serif;
+
+    font-weight: 600;
+
+    font-size: 2.6rem;
+
+    color: rgb(51, 255, 106);
+
+    text-shadow: -4px 5px 0px darkgreen;
+
+    -webkit-text-stroke: 1px rgb(34, 101, 236);
+
+}
+
+.por{
+
+    font-size: 3.4rem;
+
+    font-family: "Cherry Bomb One", system-ui;
+
+    font-weight: 600;
+
+    color: rgb(255, 255, 255);
+
+    -webkit-text-stroke: 1px purple;
+
+    text-shadow: 0px 5px 0px #980c50;
+
+}
+
+.muitas{
+
+    font-family: "Comic Relief", system-ui;
+
+    font-size: 2.4rem;
+
+    text-shadow: -3px 4px 0pc rgb(188, 19, 95);
+
+}
+
+.gwen{
+
+    font-family: "Metal Mania", system-ui;
+
+    font-size: 4.3rem;
+
+    -webkit-text-stroke: 2px #c62573;
+
+    text-shadow: 0px 5px 1px #7a083f;
+
+}
+
+.aranhaverso{
+
+    font-size: 2.5rem;
+
+    font-family: "Luckiest Guy", cursive;
+
+    color: #71a8ff;
+
+    -webkit-text-stroke: 2px rgb(180, 1, 1);
+
+    text-shadow: 0px 5px 3px black;
+
+}
+
+.terra{
+
+    font-weight: 800;
+
+    font-size: 2.5rem;
+
+    text-shadow: 3px 3px 2px rgb(9, 100, 161);
+
+}
+
+.especial{
+
+    font-family: "Satisfy", cursive;
+
+    font-weight: 800;
+
+    font-size: 5rem;
+
+    color: rgb(255, 197, 91);
+
+    text-shadow: 4px 5px 0px rgb(145, 98, 12);
+
+    -webkit-text-stroke: 0.3px yellow;
+
+}
+
+.final{
+
+    font-family: "Outfit", sans-serif;
+
+    font-size: 1.5rem;
+
+}
+
+.gwen_final{
+
+    font-family: "Metal Mania", system-ui;
+
+    font-size: 2.6rem;
+
+    -webkit-text-stroke: 2px #c62573;
+
+    text-shadow: 0px 5px 1px #7a083f;
+
+}

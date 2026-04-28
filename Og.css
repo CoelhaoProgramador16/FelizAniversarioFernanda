@@ -1,0 +1,351 @@
+@import url('https://fonts.googleapis.com/css2?family=Sekuya&display=swap');
+
+/* font-family: "Sekuya", system-ui; */
+
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+/* font-family: "Pacifico", cursive; */
+
+@import url('https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&display=swap');
+
+/* font-family: "Comic Relief", system-ui; */
+
+@import url('https://fonts.googleapis.com/css2?family=Satisfy&display=swap');
+
+/* font-family: "Satisfy", cursive; */
+
+@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap');
+
+/* font-family: "Luckiest Guy", cursive; */
+
+@import url('https://fonts.googleapis.com/css2?family=Coiny&display=swap');
+
+/* font-family: "Coiny", system-ui; */
+
+@import url('https://fonts.googleapis.com/css2?family=Gorditas:wght@400;700&display=swap');
+
+/* font-family: "Gorditas", serif; */
+
+@import url('https://fonts.googleapis.com/css2?family=Gamja+Flower&display=swap');
+
+/* font-family: "Gamja Flower", sans-serif; */
+
+@import url('https://fonts.googleapis.com/css2?family=Cal+Sans&display=swap');
+
+/* font-family: "Cal Sans", sans-serif; */
+
+@import url('https://fonts.googleapis.com/css2?family=Margarine&display=swap');
+
+/* font-family: "Margarine", sans-serif; */
+
+@import url('https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&display=swap');
+
+/* font-family: "Cherry Bomb One", system-ui; */
+
+*{
+
+    padding: 0;
+
+    margin: 0;
+
+}
+
+@keyframes sombra{
+
+    from { box-shadow: 0px 0px 0px; }
+    
+    to { box-shadow:    35px 20px 0px #000f58; }
+
+}
+
+body{
+
+    background-color: #146aff;
+
+}
+
+hr{
+
+    height: 10px;
+
+    background-color: rgb(13, 52, 115);
+
+    border: none;
+
+}
+
+a{
+
+    line-height: auto;
+
+    height: auto;
+
+    width: auto;
+
+}
+
+img{
+
+    max-width: 700px;
+
+    border-radius: 60px;
+
+    animation: sombra 2s forwards ease-in-out;
+
+}
+
+.titulo{
+
+    background-color: rgb(9, 101, 200);
+
+    height: 16rem;
+
+    display: flex;
+
+    text-align: center;
+
+}
+
+.titulo_texto{
+
+    margin: auto;
+
+    font-size: 5rem;
+
+    color: rgb(0, 174, 255);
+
+    -webkit-text-stroke: 1px white;
+
+    text-shadow: -3px 6px 0px rgb(0, 7, 21);
+
+    font-family: "Sekuya", system-ui;
+
+}
+
+.texto{
+
+    color: white;
+
+    text-align: left;
+    
+    margin-top: 4rem;
+
+    margin-left: 3rem;
+
+    margin-right: 4rem;
+
+    display: flex;
+
+    align-items: center;
+
+    line-height: 2.6rem;
+
+}
+
+.paragrafo{
+
+    font-size: 2rem;
+
+    margin: 4rem 6rem;
+
+    padding: 3rem 4rem;
+
+    background-color: #859bff;
+
+    border-radius: 50px;
+
+    text-shadow: -1px 1px 4px rgb(23, 23, 23);
+
+}
+
+.lua{
+
+    font-size: 3rem;
+
+    font-family: "Pacifico", cursive;
+
+    color: white;
+
+    text-shadow: -2px 4px 0px #00178a;
+
+}
+
+.alegria{
+
+    font-size: 3rem;
+
+    font-family: "Comic Relief", system-ui;
+
+    font-weight: 800;
+
+    color: rgb(251, 251, 96);
+
+    text-shadow:4px 4px 0px rgb(248, 70, 105);
+
+    -webkit-text-stroke: 1.5px rgb(71, 62, 3);
+
+}
+
+.diversao{
+
+    font-size: 3.5rem;
+
+    font-weight: 800;
+
+    text-shadow: -3px 3px 1px #003797;
+
+    color: rgb(255, 162, 23);
+
+}
+
+.risada{
+
+    font-size: 3.5rem;
+
+    font-family: "Satisfy", cursive;
+
+    font-weight: 800;
+
+    color: rgb(255, 124, 146);
+
+    text-shadow: 0px 4px 0px rgb(171, 4, 32);
+
+}
+
+.luz{
+
+    font-size: 3rem;
+
+    font-family: "Luckiest Guy", cursive;
+
+    color: rgb(85, 232, 255);
+
+    text-shadow: 3px 3px 0px rgb(255, 140, 0);
+
+    -webkit-text-stroke: 1.5px blue;
+
+}
+
+.brilhar{
+
+    font-weight: 800;
+
+    font-size: 3.5rem;
+
+    text-shadow: 0px 0px 5px white,
+
+                0px 0px 5px white;
+
+    font-family: "Satisfy", cursive;
+
+}
+
+.divertida{
+
+    font-family: "Coiny", system-ui;
+
+    font-size: 3rem;
+
+    color: rgb(191, 252, 99);
+
+    -webkit-text-stroke: 3px darkgreen;
+
+    text-shadow: -3px 2px 2px black;
+
+}
+
+.animada{
+
+    font-family: "Gorditas", serif;
+
+    font-size: 3rem;
+
+    color: rgb(255, 143, 255);
+
+    text-shadow: 2px 3px 0px rgb(255, 255, 54);
+
+    -webkit-text-stroke: 1.5px purple;
+
+}
+
+.baixinha{
+
+    font-size: 1.9rem;
+
+    font-family: "Gamja Flower", sans-serif;
+
+    color: rgb(88, 255, 249);
+
+    text-shadow: 0px 2.1px 0px rgb(0, 143, 143);
+
+}
+
+.acredito{
+
+    font-size: 3rem;
+
+    font-family: "Cal Sans", sans-serif;
+
+    color: rgb(155, 255, 245);
+
+    -webkit-text-stroke: 1px blue;
+
+    text-shadow: 0px 4px 0px rgb(0, 95, 63);
+
+}
+
+.quem{
+
+    font-size: 2.5rem;
+
+    font-family: "Luckiest Guy", cursive;
+
+    color: rgb(239, 48, 121);
+
+    text-shadow: 2px 3px 0px rgb(87, 0, 0);
+
+    -webkit-text-stroke: 1px rgb(0, 0, 0);
+
+}
+
+.qualquer{
+
+    font-size: 3rem;
+
+    font-family: "Margarine", sans-serif;
+
+    color: rgb(255, 255, 167);
+
+    text-shadow: -2px 4px 0px rgb(180, 255, 67);
+
+    -webkit-text-stroke: 1.5px rgb(114, 105, 2);
+
+}
+
+.cerne{
+
+    font-family: "Pacifico", cursive;
+
+    font-size: 3.8rem;
+
+    color: rgb(255, 58, 160);
+
+    text-shadow: 3px 2px 0px rgb(23, 2, 159);
+
+}
+
+.universo{
+
+    font-size: 3rem;
+
+    font-weight: 800;
+
+    text-shadow: 4px 4px 0px purple;
+
+    font-family: "Cherry Bomb One", system-ui;
+
+    letter-spacing: 2px;
+
+    -webkit-text-stroke: 1px rgb(202, 88, 255);
+
+}

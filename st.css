@@ -1,0 +1,297 @@
+@import url('https://fonts.googleapis.com/css2?family=Lilita+One&display=swap');
+
+/* font-family: "Lilita One", sans-serif; */
+
+@import url('https://fonts.googleapis.com/css2?family=Bagel+Fat+One&display=swap');
+
+/* font-family: "Bagel Fat One", system-ui; */
+
+@import url('https://fonts.googleapis.com/css2?family=Eater&display=swap');
+
+/* font-family: "Eater", serif; */
+
+@import url('https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&display=swap');
+
+/* font-family: "Cherry Bomb One", system-ui; */
+
+@import url('https://fonts.googleapis.com/css2?family=Chango&display=swap');
+
+/* font-family: "Chango", sans-serif; */
+
+@import url('https://fonts.googleapis.com/css2?family=Courgette&display=swap');
+
+/* font-family: "Courgette", cursive; */
+
+@import url('https://fonts.googleapis.com/css2?family=Gorditas:wght@400;700&display=swap');
+
+/* font-family: "Gorditas", serif; */
+
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
+
+/* family: "Archivo Black", sans-serif; */
+
+@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap');
+
+/* font-family: "Luckiest Guy", cursive; */
+
+@import url('https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&display=swap');
+
+/* font-family: "Mochiy Pop One", sans-serif; */
+
+*{
+
+    padding: 0;
+
+    margin: 0;
+
+}
+
+@keyframes sombra{
+
+    from { box-shadow: 0px 0px 0px; }
+    
+    to { box-shadow:    35px 20px 0px #d93030; }
+
+}
+
+body{
+
+    background-color: #921502;
+
+}
+
+hr{
+
+    height: 10px;
+
+    background-color: rgb(228, 73, 73);
+
+    border: none;
+
+}
+
+a{
+
+    width: 50%;
+
+    height: 100%;
+
+    margin-right: 6rem;
+
+}
+
+img{
+
+    max-width: 800px;
+
+    max-height: 600px;
+
+    border-radius: 60px;
+
+    animation: sombra 2s forwards ease-in-out;
+
+    margin-left: 9rem;
+
+    margin-right: 2rem;
+
+    margin-bottom: 3rem;
+
+}
+
+.titulo{
+
+    background-color: rgb(186, 42, 42);
+
+    height: 16rem;
+
+    display: flex;
+
+    text-align: center;
+
+}
+
+.titulo_texto{
+
+    margin: auto;
+
+    font-size: 7rem;
+
+    color: rgb(114, 0, 0);
+
+    -webkit-text-stroke: 1px rgb(235, 13, 13);
+
+    text-shadow: -6px 9px 4px rgb(70, 6, 6);
+
+    font-family: "Lilita One", sans-serif;
+
+}
+
+.texto{
+
+    color: white;
+
+    text-align: left;
+    
+    margin-top: 4rem;
+
+    margin-left: 3rem;
+
+    margin-right: 4rem;
+
+    display: flex;
+
+    align-items: center;
+
+    line-height: 2.5rem;
+
+}
+
+.paragrafo{
+
+    font-size: 2rem;
+
+    margin: 4rem 6rem;
+
+    padding: 3rem 4rem;
+
+    background-color: #ff5252;
+
+    border-radius: 50px;
+
+    text-shadow: -1px 1px 4px rgb(23, 23, 23);
+
+}
+
+.planeta{
+
+    font-size: 3rem;
+
+    font-family: "Bagel Fat One", system-ui;
+
+    color: pink;
+
+    text-shadow: 2px 3px 0px rgb(20, 17, 46);
+
+    -webkit-text-stroke: 1.5px rgb(180, 0, 63);
+
+}
+
+.invertido{
+
+    font-size: 3rem;
+
+    font-family: "Eater", serif;
+
+    color: rgb(76, 239, 239);
+
+    -webkit-text-stroke: 1px rgb(0, 50, 64);  
+    
+    text-shadow: 4px 3px 1px black;
+
+}
+
+.meiga{
+
+    font-size: 3rem;
+
+    font-family: "Cherry Bomb One", system-ui;
+
+    color: rgb(255, 105, 145);
+
+    -webkit-text-stroke: 2px rgb(126, 4, 85);
+
+    text-shadow: -2px 3px 0px pink
+
+}
+
+.fofinha{
+
+    font-size: 2.5rem;
+
+    font-family: "Chango", sans-serif;
+
+    color: rgb(144, 248, 255);
+
+    -webkit-text-stroke: 2px rgb(2, 79, 174);
+
+    text-shadow: 3px 4px 0px black;
+
+}
+
+.perfeita{
+
+    font-size: 3rem;
+
+    font-weight: 700;
+
+    font-family: "Courgette", cursive;
+
+    color: rgb(255, 220, 66);
+    
+    text-shadow: 0px 4px 0px rgb(110, 110, 0);
+
+}
+
+.incrivel{
+
+    font-size: 3rem;
+
+    font-family: "Gorditas", serif;
+
+    -webkit-text-stroke: 2px purple;
+
+}
+
+.mundo{
+
+    font-size: 2.5rem;
+
+    font-family: "Archivo Black", sans-serif;
+
+    font-weight: 800;
+
+    color: rgb(80, 182, 254);
+
+    text-shadow: -1px 4px 0px rgb(22, 124, 13);
+
+    -webkit-text-stroke: 2px rgb(7, 29, 173);
+
+}
+
+.fer{
+
+    font-size: 2.5rem;
+
+    font-family: "Luckiest Guy", cursive;
+
+    color: rgb(155, 255, 108);
+
+    -webkit-text-stroke: 2px purple;
+
+    text-shadow: 3px 4px 0px black;
+
+}
+
+.fofura{
+
+    font-size: 2.5rem;
+
+    font-family: "Cherry Bomb One", system-ui;
+
+    -webkit-text-stroke: 2px rgb(10, 204, 126);
+
+    text-shadow: -3px 4px 0px rgb(80, 74, 255);
+
+}
+
+.gatinhos{
+
+    font-size: 3rem;
+
+    font-family: "Mochiy Pop One", sans-serif;
+
+    color: rgb(255, 168, 137);
+
+    text-shadow: 3px 4px 10px red;
+
+}
